@@ -15,12 +15,28 @@ div[data-testid*="postThreadItem"] button div[data-expoimage]{
 opacity: 0
 }
 
-div[data-testid*="postThreadItem"] div + div a div[data-expoimage], div[data-testid*="postThreadItem"] div + div div[data-testid*="userAvatarImage"]{
+div[data-testid*="postThreadItem"] div + div a div[data-expoimage] {
 opacity: 0
 }
 
-div[data-testid*="feedItem-by"] > div > div:has(svg) + div img, div[data-testid*="postThreadItem"] > div + div:has(svg) img {
+div[data-testid*="feedItem-by"] > div > div:has(svg) + div img {
 opacity: 1
+}
+
+div[data-testid*="postThreadItem"] div + div a div[data-testid*="userAvatarImage"] {
+opacity: 1
+}
+
+/* post reply user avatar */
+div[data-testid*="postThreadItem"] div + div a div[data-expoimage] div[data-testid*="userAvatarImage"]{
+opacity: 1;
+filter: blur(6px);
+}
+
+/* post reply user avatar */
+div[data-testid*="postThreadItem"] div + div div[data-testid*="userAvatarImage"]{
+opacity: 1;
+filter: blur(6px);
 }
 
 a[href*="youtu"] > div > div{
@@ -66,4 +82,12 @@ opacity: 1
 
 a[href*="youtu"] > div > div:hover{
 opacity:1
+}
+
+div[data-testid*="postThreadItem"] div + div a div[data-expoimage] div[data-testid*="userAvatarImage"]:hover{
+filter: unset;
+}
+
+div[data-testid*="postThreadItem"] div + div div[data-testid*="userAvatarImage"]:hover{
+filter: unset;
 }
