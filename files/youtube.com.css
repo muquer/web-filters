@@ -14,11 +14,23 @@ animated-thumbnail-overlay-view-model img {
     background: black
 }
 
-div[id*="player-container"][role*="complementary"] video {
+div[class*="style-scope"] > div[class*="style-scope"] + div:has(video) {
+    background: black;
+}
+
+body>div[class*="theater"] video {
     opacity: 0
 }
 
-div[id*="player-container"][role*="complementary"] video:hover {
+body>div[class*="theater"] video:hover {
+    opacity: 1
+}
+
+div[id*="player-container"][role*="complementary"] {
+    opacity: 0
+}
+
+div[id*="player-container"][role*="complementary"]:hover {
     opacity: 1
 }
 
