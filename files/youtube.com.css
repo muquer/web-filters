@@ -1,0 +1,30 @@
+img {
+    opacity: 0;
+}
+
+animated-thumbnail-overlay-view-model img {
+    opacity: 1;
+}
+
+.ytSpecTouchFeedbackShapeHovered img {
+    opacity: 1;
+}
+
+.ytThumbnailViewModelImage {
+    background: black
+}
+
+div[id*="player-container"][role*="complementary"] video {
+    opacity: 0
+}
+
+div[id*="player-container"][role*="complementary"] video:hover {
+    opacity: 1
+}
+
+/*
+img[class*="ytSpecAvatarShapeImage"]{
+    opacity:1;
+    filter: blur(6px);
+}
+*/

@@ -1,50 +1,50 @@
-div[data-testid="contentHider-post"] div[data-expoimage]{
-opacity: 0
+div[data-testid="contentHider-post"] div[data-expoimage] {
+    opacity: 0
 }
 
 
-div[data-testid="contentHider-post"] div[style*="background-image"]{
-opacity: 0
+div[data-testid="contentHider-post"] div[style*="background-image"] {
+    opacity: 0
 }
 
-div[data-testid*="postThreadItem"] div[style*="background-image"]{
-opacity: 0
+div[data-testid*="postThreadItem"] div[style*="background-image"] {
+    opacity: 0
 }
 
-div[data-testid*="postThreadItem"] button div[data-expoimage]{
-opacity: 0
+div[data-testid*="postThreadItem"] button div[data-expoimage] {
+    opacity: 0
 }
 
-div[data-testid*="postThreadItem"] div + div a div[data-expoimage] {
-opacity: 0
+div[data-testid*="postThreadItem"] div+div a div[data-expoimage] {
+    opacity: 0
 }
 
-div[data-testid*="feedItem-by"] > div > div:has(svg) + div img {
-opacity: 1
+div[data-testid*="feedItem-by"]>div>div:has(svg)+div img {
+    opacity: 1
 }
 
-div[data-testid*="postThreadItem"] div + div a div[data-testid*="userAvatarImage"] {
-opacity: 1
-}
-
-/* post reply user avatar */
-div[data-testid*="postThreadItem"] div + div a div[data-expoimage] div[data-testid*="userAvatarImage"]{
-opacity: 1;
-filter: blur(6px);
+div[data-testid*="postThreadItem"] div+div a div[data-testid*="userAvatarImage"] {
+    opacity: 1
 }
 
 /* post reply user avatar */
-div[data-testid*="postThreadItem"] div + div div[data-testid*="userAvatarImage"]{
-opacity: 1;
-filter: blur(6px);
+div[data-testid*="postThreadItem"] div+div a div[data-expoimage] div[data-testid*="userAvatarImage"] {
+    opacity: 1;
+    filter: blur(6px);
 }
 
-a[href*="youtu"] > div > div{
-opacity:0
+/* post reply user avatar */
+div[data-testid*="postThreadItem"] div+div div[data-testid*="userAvatarImage"] {
+    opacity: 1;
+    filter: blur(6px);
 }
 
-a[href*="youtu"] > div > div + div{
-opacity:1
+a[href*="youtu"]>div>div {
+    opacity: 0
+}
+
+a[href*="youtu"]>div>div+div {
+    opacity: 1
 }
 
 
@@ -52,42 +52,43 @@ opacity:1
 opacity:1
 }*/
 
-div[data-testid*="feedItem-by"] > div > div:has(svg) + div img:hover, div[data-testid*="postThreadItem"] > div + div img:hover {
-opacity: 1
+div[data-testid*="feedItem-by"]>div>div:has(svg)+div img:hover,
+div[data-testid*="postThreadItem"]>div+div img:hover {
+    opacity: 1
 }
 
-div[data-testid="contentHider-post"]  div[data-expoimage]:hover{
-opacity: 1
+div[data-testid="contentHider-post"] div[data-expoimage]:hover {
+    opacity: 1
 }
 
-div[data-testid*="postThreadItem"] div[data-expoimage="true"]:hover{
-opacity:1
+div[data-testid*="postThreadItem"] div[data-expoimage="true"]:hover {
+    opacity: 1
 }
 
-div[data-testid="contentHider-post"] div[style*="background-image"]:hover{
-opacity: 1
+div[data-testid="contentHider-post"] div[style*="background-image"]:hover {
+    opacity: 1
 }
 
-div[data-testid*="postThreadItem"] div[style*="background-image"]:hover{
-opacity: 1
+div[data-testid*="postThreadItem"] div[style*="background-image"]:hover {
+    opacity: 1
 }
 
-div[data-testid*="postThreadItem"]  div[data-expoimage]:hover{
-opacity: 1
+div[data-testid*="postThreadItem"] div[data-expoimage]:hover {
+    opacity: 1
 }
 
-div[data-testid="contentHider-post"] div + div div[data-expoimage*="true"]:hover{
-opacity: 1
+div[data-testid="contentHider-post"] div+div div[data-expoimage*="true"]:hover {
+    opacity: 1
 }
 
-a[href*="youtu"] > div > div:hover{
-opacity:1
+a[href*="youtu"]>div>div:hover {
+    opacity: 1
 }
 
-div[data-testid*="postThreadItem"] div + div a div[data-expoimage] div[data-testid*="userAvatarImage"]:hover{
-filter: unset;
+div[data-testid*="postThreadItem"] div+div a div[data-expoimage] div[data-testid*="userAvatarImage"]:hover {
+    filter: unset;
 }
 
-div[data-testid*="postThreadItem"] div + div div[data-testid*="userAvatarImage"]:hover{
-filter: unset;
+div[data-testid*="postThreadItem"] div+div div[data-testid*="userAvatarImage"]:hover {
+    filter: unset;
 }
