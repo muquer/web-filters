@@ -30,13 +30,13 @@ div[data-testid*="postThreadItem"] div+div a div[data-testid*="userAvatarImage"]
 /* post reply user avatar */
 div[data-testid*="postThreadItem"] div+div a div[data-expoimage] div[data-testid*="userAvatarImage"] {
     opacity: 1;
-    filter: blur(6px);
+    filter: blur(6px)
 }
 
 /* post reply user avatar */
 div[data-testid*="postThreadItem"] div+div div[data-testid*="userAvatarImage"] {
     opacity: 1;
-    filter: blur(6px);
+    filter: blur(6px)
 }
 
 a[href*="youtu"]>div>div {
@@ -86,9 +86,9 @@ a[href*="youtu"]>div>div:hover {
 }
 
 div[data-testid*="postThreadItem"] div+div a div[data-expoimage] div[data-testid*="userAvatarImage"]:hover {
-    filter: unset;
+    filter: unset
 }
 
 div[data-testid*="postThreadItem"] div+div div[data-testid*="userAvatarImage"]:hover {
-    filter: unset;
+    filter: unset
 }

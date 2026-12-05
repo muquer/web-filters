@@ -1,13 +1,13 @@
 img {
-    opacity: 0;
+    opacity: 0
 }
 
 animated-thumbnail-overlay-view-model img {
-    opacity: 1;
+    opacity: 1
 }
 
 .ytSpecTouchFeedbackShapeHovered img {
-    opacity: 1;
+    opacity: 1
 }
 
 .ytThumbnailViewModelImage {
