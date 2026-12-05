@@ -2,6 +2,10 @@ img {
     opacity: 0
 }
 
+img:hover {
+    opacity: 1;
+}
+
 animated-thumbnail-overlay-view-model img {
     opacity: 1
 }
@@ -14,7 +18,7 @@ animated-thumbnail-overlay-view-model img {
     background: black
 }
 
-div[class*="style-scope"] > div[class*="style-scope"] + div:has(video) {
+div[class*="style-scope"]>div[class*="style-scope"]+div:has(video) {
     background: black;
 }
 
